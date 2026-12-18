@@ -873,6 +873,27 @@ html[data-theme="light"] .icon-moon {
   gap: 1.5rem;
 }
 
+.projects-empty {
+  grid-column: 1 / -1;
+  padding: 3rem 1.5rem;
+  text-align: center;
+  background-color: var(--bg-card);
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+.projects-empty-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.4rem;
+}
+
+.projects-empty-text {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+}
+
 .project-card {
   display: flex;
   flex-direction: column;

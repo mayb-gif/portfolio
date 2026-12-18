@@ -5,60 +5,7 @@
 (() => {
   "use strict";
 
-  const PROJECT_DETAILS = {
-    taskflow: {
-      category: "Web App",
-      title: "TaskFlow Kanban Workspace",
-      description:
-        "A responsive sprint and personal productivity board engineered with semantic HTML, CSS Grid, and modular JavaScript. Built to handle smooth task organization across desktop and mobile viewports without heavy frameworks.",
-      highlights: [
-        "Drag-and-drop workflow across To Do, In Progress, and Done columns.",
-        "Real-time keyword search and priority badge filtering.",
-        "Automatic persistence via localStorage with undo toast feedback."
-      ],
-      tech: ["HTML5", "CSS Grid", "JavaScript (ES6+)", "localStorage"],
-      repo: "https://github.com/"
-    },
-    pulsemetrics: {
-      category: "API & Tool",
-      title: "PulseMetrics API Monitor",
-      description:
-        "A lightweight endpoint health and latency monitor designed for small engineering teams. Periodically checks REST APIs, tracks p95 response times, and surfaces downtime alerts in a clean dashboard.",
-      highlights: [
-        "Configurable polling intervals with timeout and retry handling.",
-        "Express backend endpoints for health-check history and CSV export.",
-        "Responsive status cards with color-blind friendly indicators."
-      ],
-      tech: ["Node.js", "Express", "Fetch API", "REST"],
-      repo: "https://github.com/"
-    },
-    aether: {
-      category: "UI & Design",
-      title: "Aether Design Token Kit",
-      description:
-        "A reusable UI foundation featuring CSS custom property tokens, fluid typography scales, accessible form controls, and dual dark/light color palettes calibrated for WCAG AA contrast.",
-      highlights: [
-        "Zero-dependency CSS architecture with predictable naming.",
-        "Keyboard-first navigation and visible focus rings on all controls.",
-        "Adaptive grid patterns tested from 320px mobile up to 1440px desktop."
-      ],
-      tech: ["CSS Custom Properties", "WCAG AA", "Flexbox & Grid"],
-      repo: "https://github.com/"
-    },
-    fintrack: {
-      category: "Web App",
-      title: "FinTrack Expense Planner",
-      description:
-        "A personal finance and monthly budget tracker that helps users categorize spending, set savings targets, and review trends with clean interactive summaries.",
-      highlights: [
-        "Instant category totals and monthly budget progress indicators.",
-        "Client-side CSV export for spreadsheet backups.",
-        "Touch-friendly mobile entry form with strict input validation."
-      ],
-      tech: ["JavaScript", "PostgreSQL", "Responsive Charts", "SQL"],
-      repo: "https://github.com/"
-    }
-  };
+  const PROJECT_DETAILS = {};
 
   /* ------------------------------------------------------------------------
      Theme Toggle (Dark / Light)

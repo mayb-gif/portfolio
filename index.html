@@ -186,7 +186,7 @@
 
             <div class="stats-row">
               <div class="stat-box">
-                <span class="stat-value">1</span>
+                <span class="stat-value">0</span>
                 <span class="stat-label">Completed Projects</span>
               </div>
               <div class="stat-box">
@@ -390,147 +390,15 @@
           <span class="section-eyebrow">Selected Work</span>
           <h2 class="section-title">Projects</h2>
           <p class="section-subtitle">
-            Real-world builds demonstrating frontend craftsmanship, API integration, and problem solving.
+            Projects and case studies will be added here soon.
           </p>
         </div>
 
-        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by category">
-          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All</button>
-          <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">Web Apps</button>
-          <button type="button" class="filter-btn" data-project-filter="ui" role="tab" aria-selected="false">UI &amp; Design</button>
-          <button type="button" class="filter-btn" data-project-filter="api" role="tab" aria-selected="false">APIs &amp; Tools</button>
-        </div>
-
         <div class="projects-grid" id="projects-grid">
-          <article class="project-card reveal" data-project-category="web">
-            <div class="project-thumb thumb-blue" aria-hidden="true">
-              <span class="thumb-badge">Web App</span>
-              <svg viewBox="0 0 120 72" class="thumb-graphic">
-                <rect x="10" y="10" width="100" height="52" rx="8" fill="rgba(255,255,255,0.14)" />
-                <rect x="18" y="20" width="36" height="8" rx="4" fill="rgba(255,255,255,0.7)" />
-                <rect x="18" y="34" width="84" height="6" rx="3" fill="rgba(255,255,255,0.35)" />
-                <rect x="18" y="46" width="54" height="6" rx="3" fill="rgba(255,255,255,0.35)" />
-              </svg>
-            </div>
-            <div class="project-body">
-              <h3>TaskFlow Kanban Workspace</h3>
-              <p>
-                A responsive sprint and task board featuring drag-and-drop columns, instant search, and persistent local state.
-              </p>
-              <ul class="tag-list">
-                <li>HTML5</li>
-                <li>CSS Grid</li>
-                <li>JavaScript</li>
-              </ul>
-              <div class="project-actions">
-                <button
-                  type="button"
-                  class="btn btn-sm btn-primary open-modal-btn"
-                  data-project-id="taskflow"
-                >
-                  Project Details
-                </button>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Source Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-project-category="api">
-            <div class="project-thumb thumb-purple" aria-hidden="true">
-              <span class="thumb-badge">API &amp; Tool</span>
-              <svg viewBox="0 0 120 72" class="thumb-graphic">
-                <circle cx="34" cy="36" r="14" fill="rgba(255,255,255,0.2)" />
-                <circle cx="86" cy="24" r="10" fill="rgba(255,255,255,0.25)" />
-                <circle cx="86" cy="48" r="10" fill="rgba(255,255,255,0.25)" />
-                <line x1="48" y1="32" x2="76" y2="25" stroke="rgba(255,255,255,0.75)" stroke-width="3" />
-                <line x1="48" y1="40" x2="76" y2="47" stroke="rgba(255,255,255,0.75)" stroke-width="3" />
-              </svg>
-            </div>
-            <div class="project-body">
-              <h3>PulseMetrics API Monitor</h3>
-              <p>
-                Lightweight uptime and latency dashboard that polls REST endpoints, charts response times, and logs incidents.
-              </p>
-              <ul class="tag-list">
-                <li>Node.js</li>
-                <li>Express</li>
-                <li>Fetch API</li>
-              </ul>
-              <div class="project-actions">
-                <button
-                  type="button"
-                  class="btn btn-sm btn-primary open-modal-btn"
-                  data-project-id="pulsemetrics"
-                >
-                  Project Details
-                </button>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Source Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-project-category="ui">
-            <div class="project-thumb thumb-teal" aria-hidden="true">
-              <span class="thumb-badge">UI &amp; Design</span>
-              <svg viewBox="0 0 120 72" class="thumb-graphic">
-                <rect x="14" y="14" width="40" height="44" rx="6" fill="rgba(255,255,255,0.22)" />
-                <rect x="62" y="14" width="44" height="20" rx="6" fill="rgba(255,255,255,0.45)" />
-                <rect x="62" y="40" width="44" height="18" rx="6" fill="rgba(255,255,255,0.28)" />
-              </svg>
-            </div>
-            <div class="project-body">
-              <h3>Aether Design Token Kit</h3>
-              <p>
-                Accessible component library and responsive CSS token system supporting dark/light themes and WCAG AA contrast.
-              </p>
-              <ul class="tag-list">
-                <li>CSS Variables</li>
-                <li>Accessibility</li>
-                <li>Responsive UI</li>
-              </ul>
-              <div class="project-actions">
-                <button
-                  type="button"
-                  class="btn btn-sm btn-primary open-modal-btn"
-                  data-project-id="aether"
-                >
-                  Project Details
-                </button>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Source Code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="project-card reveal" data-project-category="web">
-            <div class="project-thumb thumb-amber" aria-hidden="true">
-              <span class="thumb-badge">Web App</span>
-              <svg viewBox="0 0 120 72" class="thumb-graphic">
-                <polyline points="16,50 38,34 58,42 82,20 104,28" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-                <circle cx="82" cy="20" r="5" fill="#ffffff" />
-              </svg>
-            </div>
-            <div class="project-body">
-              <h3>FinTrack Expense Planner</h3>
-              <p>
-                Personal budget tracker with interactive monthly category breakdowns, CSV export, and mobile-friendly entry.
-              </p>
-              <ul class="tag-list">
-                <li>JavaScript</li>
-                <li>PostgreSQL</li>
-                <li>Charts</li>
-              </ul>
-              <div class="project-actions">
-                <button
-                  type="button"
-                  class="btn btn-sm btn-primary open-modal-btn"
-                  data-project-id="fintrack"
-                >
-                  Project Details
-                </button>
-                <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">Source Code</a>
-              </div>
-            </div>
-          </article>
+          <div class="projects-empty reveal">
+            <p class="projects-empty-title">No projects added yet</p>
+            <p class="projects-empty-text">This section is currently empty. Check back soon for upcoming work.</p>
+          </div>
         </div>
       </div>
     </section>
